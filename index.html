@@ -1,0 +1,308 @@
+
+Gemini
+New chat
+Search chats
+Images
+Videos
+Library
+New notebook
+Создание HTML-шаблона для сайта.
+Восстановление HestiaCP после удаления домена
+Cloudflare: Решение проблем с файлами txt
+Aesthetic Notebook Flatlay, Product Photography
+Промисловий дизайн та 3D-друк: Промпт
+Vertical Video Prompts: Abstract Gradients
+Conversation with Gemini
+Создай мне лендинг для вот этого сайта https://uagametech.org/
+
+Сайт будет закрыт на реконструкцию и нужен какой то шаблон . Делай просто в html формате
+
+Ваш HTML-шаблон для страницы-заглушки готов:
+
+HTML icon
+uagametech_under_construction
+ HTML 
+Open
+Я создал стильный и современный лендинг в темных тонах с неоновыми акцентами — такой дизайн отлично подходит для игровой и технологической тематики (GameTech).
+
+Особенности шаблона:
+
+Все в одном файле: CSS-стили и анимации уже встроены внутрь HTML. Вам не нужно подключать дополнительные файлы.
+
+Адаптивность: Лендинг корректно отображается как на компьютерах, так и на мобильных устройствах.
+
+Дизайн: Темный текстурированный фон с абстрактным свечением, стилизованный лоадер и анимированная полоса «прогресса», которая визуально дает понять, что идут работы.
+
+Контент: Текст написан на русском языке с указанием почты info@uagametech.org (ее можно легко заменить в коде при необходимости).
+
+Вы можете скачать файл по ссылке выше, переименовать его в index.html и загрузить в корень вашего сайта.
+
+А теперь тоже самое, только для этого сайта https://evolvegadget.shop/
+
+Ваш HTML-шаблон для магазина готов:
+
+HTML icon
+evolvegadget_under_construction
+ HTML 
+Open
+Для evolvegadget.shop я разработал совершенно другой дизайн, который больше подходит для магазина электроники.
+
+Особенности этого варианта:
+
+Стиль "High-Tech": Глубокий темный фон со строгой сеткой и плавным, размытым свечением в синих (Tech Blue) и голубых (Cyan) тонах — это создает ассоциации с современными гаджетами и электроникой.
+
+Анимации: Добавлена парящая 3D-иконка корзины (в векторе) и стильный индикатор загрузки с пульсирующими точками.
+
+Текст: Адаптирован специально под интернет-магазин — добавлен акцент на то, что улучшается система заказов и загружаются новые товары. Также есть отдельный призыв написать на почту по поводу текущих заказов (что очень важно для магазинов, которые уходят на паузу).
+
+Автономность: Как и в первом случае, HTML включает в себя всё необходимое. Картинки не съедут, так как иконка реализована с помощью встроенного SVG-кода.
+
+Вы можете скачать его, переименовать в index.html и загрузить на хостинг. Почту внизу страницы (support@evolvegadget.shop) при необходимости можно легко поменять в коде.
+
+
+
+
+Gemini is AI and can make mistakes.
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evolve Gadget — Техническое обслуживание</title>
+    <style>
+        :root {
+            --primary-color: #007bff; /* Tech Blue */
+            --secondary-color: #00d2ff;
+            --bg-color: #050508;
+            --text-main: #f0f0f5;
+            --text-secondary: #8a8a9e;
+            --panel-bg: rgba(15, 15, 20, 0.7);
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body, html {
+            width: 100%;
+            height: 100%;
+            font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        /* Tech grid background */
+        .background {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image: 
+                linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 30px 30px;
+            z-index: 0;
+        }
+
+        /* Subtle glowing circles */
+        .glow {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(120px);
+            z-index: 1;
+            opacity: 0.4;
+            animation: float 10s infinite ease-in-out alternate;
+        }
+
+        .glow-blue {
+            width: 400px; height: 400px;
+            background: var(--primary-color);
+            top: -100px; left: -100px;
+        }
+
+        .glow-cyan {
+            width: 300px; height: 300px;
+            background: var(--secondary-color);
+            bottom: -50px; right: -50px;
+            animation-delay: -5s;
+        }
+
+        @keyframes float {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(30px, 50px); }
+        }
+
+        .container {
+            max-width: 650px;
+            width: 90%;
+            padding: 60px 40px;
+            background: var(--panel-bg);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255,255,255,0.1);
+            text-align: center;
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            position: relative;
+            z-index: 10;
+        }
+
+        .icon-container {
+            margin-bottom: 25px;
+            display: inline-block;
+            position: relative;
+        }
+
+        .icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 10px 30px rgba(0, 123, 255, 0.4);
+            animation: levitate 3s infinite ease-in-out;
+        }
+
+        .icon svg {
+            width: 35px;
+            height: 35px;
+            fill: #ffffff;
+        }
+
+        @keyframes levitate {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .logo {
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            font-weight: 400;
+            color: var(--secondary-color);
+            margin-bottom: 25px;
+        }
+
+        .description {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+            max-width: 90%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .loading-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .loading-text {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .dots-bar {
+            display: flex;
+            gap: 8px;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            background-color: var(--text-secondary);
+            border-radius: 50%;
+            animation: pulse-dot 1.5s infinite ease-in-out;
+        }
+
+        .dot:nth-child(1) { animation-delay: 0s; }
+        .dot:nth-child(2) { animation-delay: 0.2s; }
+        .dot:nth-child(3) { animation-delay: 0.4s; }
+        .dot:nth-child(4) { animation-delay: 0.6s; }
+
+        @keyframes pulse-dot {
+            0%, 100% { background-color: var(--text-secondary); transform: scale(1); }
+            50% { background-color: var(--secondary-color); transform: scale(1.3); box-shadow: 0 0 10px var(--secondary-color); }
+        }
+
+        .contacts {
+            margin-top: 30px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .contacts a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.2s;
+            border-bottom: 1px dashed rgba(255,255,255,0.3);
+        }
+
+        .contacts a:hover {
+            color: var(--secondary-color);
+            border-bottom-color: var(--secondary-color);
+        }
+        
+        @media (max-width: 600px) {
+            .logo { font-size: 1.8rem; }
+            .container { padding: 40px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="background"></div>
+    <div class="glow glow-blue"></div>
+    <div class="glow glow-cyan"></div>
+
+    <div class="container">
+        <div class="icon-container">
+            <div class="icon">
+                <!-- Shopping cart / Gadget icon SVG -->
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1.003 1.003 0 0 0 20 4H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+                </svg>
+            </div>
+        </div>
+        
+        <div class="logo">Evolve Gadget</div>
+        <div class="subtitle">Магазин обновляется</div>
+
+
+        <div class="loading-container">
+            <div class="loading-text">Оптимизация систем</div>
+            <div class="dots-bar">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div>
+
+
+    </div>
+</body>
+</html>
+evolvegadget_under_construction.html
+Displaying evolvegadget_under_construction.html.
